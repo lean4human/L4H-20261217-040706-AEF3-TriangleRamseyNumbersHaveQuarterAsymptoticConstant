@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-040706-AEF3-TriangleRamseyNumbersHaveQuarterAsymptoticConstant",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "1dfdafc405f79071d1b2b17e244a132d004b59c5fc22239a8e7b6fc077b11c7f",
+      "source": {
+        "revision": "2cd05031faa73745e9d7e9768937fcec7877e680",
+        "path": "README.md",
+        "sha256": "644f4da2e7bc6f1ac0beae5655c57f8867d4eede6ab2f1c435fa29f82726b77a",
+        "authors": [
+          "Gonzalo Fiz Pontiveros",
+          "Simon Griffiths",
+          "Robert Morris"
+        ],
+        "locator": "Conjecture 1.3, printed p. 4 and PDF p. 4",
+        "prior_credit": "Campos, Jenssen, Michelen and Sahasrabudhe, Theorem 1.1 of arXiv:2505.13371v1, proved a lower bound that forces the normalized lower limit to be at least one third. This exceeds one quarter and disproves Conjecture 1.3."
+      },
+      "reading": {
+        "en": {
+          "statement": "As $k$ tends to infinity through the positive integers, the conjecture asserts that\n\n$$\nR(3,k)=\\left(\\frac14+o(1)\\right)\\frac{k^2}{\\log k}.\n$$\n\nEquivalently, the normalized Ramsey numbers satisfy\n\n$$\n\\lim_{k\\to\\infty}\\frac{R(3,k)\\log k}{k^2}=\\frac14.\n$$",
+          "title": "Fiz Pontiveros, Griffiths and Morris’s Conjecture 1.3 on the quarter constant for triangle Ramsey numbers",
+          "value": "This formalization records the exact leading-constant conjecture that guided work following the triangle-free process bound and supplies a precise target for formalizing its disproof."
+        },
+        "zh": {
+          "statement": "当 $k$ 沿正整数趋于无穷时，猜想断言\n\n$$\nR(3,k)=\\left(\\frac14+o(1)\\right)\\frac{k^2}{\\log k}.\n$$\n\n等价地，归一化后的拉姆齐数满足\n\n$$\n\\lim_{k\\to\\infty}\\frac{R(3,k)\\log k}{k^2}=\\frac14.\n$$",
+          "title": "Fiz Pontiveros、Griffiths 和 Morris 关于三角形拉姆齐数四分之一渐近常数的猜想 1.3",
+          "value": "这个形式化陈述保留了无三角形过程给出下界后提出的精确首项常数猜想，并为形式化其否证提供明确目标。"
+        }
+      }
+    }
+  }
 }
